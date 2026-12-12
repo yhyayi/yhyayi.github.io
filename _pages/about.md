@@ -33,23 +33,23 @@ Hi! I am a second-year PhD student at [Tsinghua University](https://www.tsinghua
 (* denotes equal/core contribution, <sup>†</sup> denotes project lead, <sup>‡</sup> indicates corresponding author.)
 
 - [xInfer: Elastic Parallelism and Load Balancing for Long-Tail Offline LLM Inference](https://arxiv.org/abs/2612.05145)<br>
-  Ao Sun, **Yinghao Chen**, Shiju Wang, Weilin Zhao, Yuxiang Huang, Chaojun Xiao, Xu Han, Zhiyuan Liu<br>
+  Ao Sun\*, **Yinghao Chen\***, Shiju Wang, Weilin Zhao, Yuxiang Huang, Chaojun Xiao<sup>‡</sup>, Xu Han<sup>‡</sup>, Zhiyuan Liu<br>
   *arXiv preprint (under review at MLSys)*<br>
 
 - [StudyBench: Can Self-Evolution Squeeze Textbooks for Olympiad Capability?](https://arxiv.org/abs/2609.00787)<br>
-  **Yinghao Chen\***, Zixi Chen\*, Bingxiang He∗<sup>‡</sup>, Ziqing Qiao, Huan-ang Gao, Yinuo Xu, Yuxin Zuo, Zeyuan Liu, Yuhao Zhan, Chaojun Xiao<sup>‡</sup><br>
+  **Yinghao Chen\***, Zixi Chen\*, Bingxiang He\*<sup>‡</sup>, Ziqing Qiao, Huan-ang Gao, Yinuo Xu, Yuxin Zuo, Zeyuan Liu, Yuhao Zhan, Chaojun Xiao<sup>‡</sup><br>
   *EMNLP 2026 Findings* [[GitHub]](https://github.com/thunlp/StudyBench)<br>
 
 - [CPMobius: Iterative Coach-Player Reasoning for Data-Free Reinforcement Learning](https://arxiv.org/abs/2602.02979)<br>
-  Ran Li, Zeyuan Liu, **Yinghao Chen**, Bingxiang He, Jiarui Yuan, Zixuan Fu, Weize Chen, Jinyi Hu, Chen Qian, Zhiyuan Liu, Maosong Sun<br>
+  Ran Li\*, Zeyuan Liu\*, **Yinghao Chen**, Bingxiang He, Jiarui Yuan, Zixuan Fu, Weize Chen, Jinyi Hu, Chen Qian, Zhiyuan Liu<sup>‡</sup>, Maosong Sun<sup>‡</sup><br>
   *ICML 2026* [[GitHub]](https://github.com/thunlp/CPMobius)<br>
 
 - [JustRL: Scaling a 1.5B LLM with a Simple RL Recipe](https://arxiv.org/abs/2512.16649)<br>
-  Bingxiang He, Zekai Qu, Zeyuan Liu, **Yinghao Chen**, Yuxin Zuo, Cheng Qian, Kaiyan Zhang, Weize Chen, Chaojun Xiao, Ganqu Cui, Ning Ding, Zhiyuan Liu<br>
+  Bingxiang He\*, Zekai Qu\*, Zeyuan Liu, **Yinghao Chen**, Yuxin Zuo, Cheng Qian, Kaiyan Zhang, Weize Chen, Chaojun Xiao, Ganqu Cui, Ning Ding<sup>‡</sup>, Zhiyuan Liu<sup>‡</sup><br>
   *ICLR 2026 Blogpost Track* [[GitHub]](https://github.com/thunlp/JustRL)<br>
 
 - [OS-MAP: How Far Can Computer-Using Agents Go in Breadth and Depth?](https://arxiv.org/abs/2507.19132)<br>
-  Xuetian Chen, **Yinghao Chen**, Xinfeng Yuan, Zhuo Peng, Lu Chen, Yuekeng Li, Zhoujia Zhang, Yingqian Huang, Leyan Huang, Jiaqing Liang, Tianbao Xie, Zhiyong Wu, Qiushi Sun, Biqing Qi, Bowen Zhou<br>
+  Xuetian Chen\*, **Yinghao Chen**, Xinfeng Yuan, Zhuo Peng, Lu Chen, Yuekeng Li, Zhoujia Zhang, Yingqian Huang, Leyan Huang, Jiaqing Liang, Tianbao Xie, Zhiyong Wu, Qiushi Sun, Biqing Qi<sup>‡</sup>, Bowen Zhou<sup>‡</sup><br>
   *arXiv preprint* [[GitHub]](https://github.com/OS-Copilot/OS-Map)<br>
 
 # 📖 Educations
